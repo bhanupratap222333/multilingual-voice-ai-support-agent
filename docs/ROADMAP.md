@@ -40,5 +40,5 @@ Work proceeds one task at a time with user approval between tasks.
 ## Phase 6 — Deployment & Portfolio Polish
 - [~] **Task 13 — Deployment Readiness** *(Config ready — `docker build` & cloud deploy not performed)*
   - Non-root single-worker `Dockerfile`, `.dockerignore`, `docs/DEPLOYMENT.md`, and local production-config `/health` + WS handshake check.
-- [~] **Task 14 — GitHub Portfolio Preparation** *(Cleanup & README done — Git remote/push pending)*
-  - Updated `README.md` and docs, cleaned `.DS_Store`, updated `.gitignore`, and organized supplied media in `docs/screenshots/`.
+- [x] **Task 14 — GitHub Portfolio Preparation** *(Done — committed and pushed to `main`)*
+  - Updated `README.md` and docs, cleaned `.DS_Store`, updated `.gitignore`, organized supplied media in `docs/screenshots/`, committed (`da379a3`), and pushed to `origin/main`.

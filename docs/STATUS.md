@@ -7,7 +7,7 @@ _Last updated: 2026-12-20_
 - **Live integration (Task 10):** Passed — Sarvam STT, Gemini (`gemini-3.5-flash-lite`), and Sarvam TTS live integrations have passed.
 - **Frontend (Tasks 11–12):** Implemented — displays transcripts and plays assistant audio.
 - **Deployment config (Task 13):** Implemented (`Dockerfile`, `.dockerignore`, `docs/DEPLOYMENT.md`). Actual cloud deployment and local `docker build` have **not** been performed.
-- **Portfolio cleanup (Task 14):** Docs, `.gitignore`, `.DS_Store` cleanup, and supplied media in `docs/screenshots/` updated. Git repository/remote publishing is pending (see below).
+- **Portfolio cleanup (Task 14):** Done — docs, `.gitignore`, `.DS_Store` cleanup, and supplied media in `docs/screenshots/` updated, committed (`da379a3`), and pushed to `origin/main`.
 - **Not started:** Task 9 (OpenAI adapter).
 
 ## Task Summary
@@ -27,7 +27,7 @@ _Last updated: 2026-12-20_
 | 11. Frontend setup & core UI (`frontend/`) | Implemented | Next.js 15, TypeScript, Tailwind CSS v4 (`D-15`), WS hook, status/language/call controls. |
 | 12. Browser voice & transcript (`frontend/`) | Implemented | `MediaRecorder` (29s cap), 256 KB chunked `audio.input`, transcript view, `<audio>` playback, cleanup, `audio.test.ts`. |
 | 13. Deployment readiness | Config ready | Non-root single-worker `Dockerfile`, `.dockerignore`, `docs/DEPLOYMENT.md` (`D-16`); cloud deploy not performed. |
-| 14. Portfolio cleanup & README | Cleaned up | `README.md`, docs, `.gitignore`, and `docs/screenshots/` updated; Git remote not configured yet. |
+| 14. Portfolio cleanup & README | Done | `README.md`, docs, `.gitignore`, and `docs/screenshots/` updated; committed (`da379a3`) and pushed to `main`. |
 
 ## Test & Check Results
 - **Backend suite (`.venv/bin/pytest -v`):** 59 passed (mocked providers).
@@ -47,4 +47,4 @@ _Last updated: 2026-12-20_
 - `app/utils/audio.py` is an empty placeholder, `llm_provider` config matching is case-sensitive, STT/LLM/TTS latency metrics are not implemented, `eslint` is not installed in `frontend/`, and 2 transitive `npm install` advisories (1 moderate, 1 high) remain unforced.
 
 ## Next Step
-Initialize Git, add the GitHub remote, commit and push the cleaned repository. Cloud deployment and Task 9 (OpenAI adapter) remain optional future work.
+Cloud deployment and Task 9 (OpenAI adapter) remain optional future work.
